@@ -1,0 +1,36 @@
+MINECRAFT JAVA EDITION - DONKEY DUPE METHOD
+============================================
+
+WHAT YOU NEED:
+- 1 Donkey (or Llama, Mule)
+- 1 Chest
+- Items to duplicate
+
+STEPS:
+1. Tame the donkey (right-click until hearts appear)
+2. Put chest on donkey (right-click with chest in hand)
+3. Open donkey inventory (Shift + Right-click)
+4. Put items you want to dupe in the donkey's chest
+5. Press ESC (close the inventory)
+6. Immediately press ESC again (open pause menu)
+7. Click "Save and Quit to Title"
+8. AS THE WORLD IS SAVING (loading screen), quickly:
+   - Press ESC to unpause
+   - Open donkey inventory again
+   - Take out the items
+9. Rejoin the world
+
+RESULT: Items should be in your inventory AND still in the donkey
+
+TIMING TIP:
+- The key is opening the donkey during the save process
+- Practice the timing a few times
+- Works best on slower computers (more save time)
+
+ALTERNATIVE - LLAMA METHOD:
+- Same steps, but llamas are easier to find in mountains
+- Works identically to donkey
+
+============================================
+If this doesn't work, your version may have patched it.
+Try TNT duplication instead (universally works).

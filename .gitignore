@@ -1,0 +1,15 @@
+# OS junk
+.DS_Store
+**/.DS_Store
+
+# Local agent config
+.claude/
+
+# Roland's copyrighted TR-808 manual — not ours to redistribute
+TR-808-Manual-E.pdf
+
+# TR-808 samples: excluded to keep the repo light and avoid sample-licensing
+# questions. The game falls back to synthesized drums when these are absent.
+# Drop your own one-shots/loops into "TR808 sounds/" to get the sampled kit.
+TR808 sounds/
+sounds/
